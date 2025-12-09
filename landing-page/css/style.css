@@ -1,0 +1,4 @@
+/* landing-page/css/style.css — by M. Cengimbo */
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#222}
+.lp-header{padding:4rem 1rem;text-align:center;background:linear-gradient(135deg,#fff,#f7f9ff)}
+.btn{background:#111;color:#fff;padding:.6rem 1rem;border-radius:6px;text-decoration:none}

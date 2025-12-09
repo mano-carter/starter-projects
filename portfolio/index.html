@@ -1,0 +1,66 @@
+<!doctype html>
+<!-- portfolio/index.html — by M. Cengimbo -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Mandisi Cengimbo — Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+<nav class="nav">
+<a class="logo" href="#">M. Cengimbo</a>
+<button class="nav-toggle" aria-label="toggle navigation">☰</button>
+<ul class="nav-list">
+<li><a href="#about">About</a></li>
+<li><a href="#work">Work</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+
+<main>
+<section id="hero" class="hero">
+<h1>Hi, I'm Mandisi — Front-End Developer & Designer</h1>
+<p>Building accessible and responsive web experiences.</p>
+<a class="cta" href="#work">View Work</a>
+</section>
+
+
+<section id="about" class="about">
+<h2>About</h2>
+<p>Creative front-end developer with a strong eye for visual design.</p>
+</section>
+
+
+<section id="work" class="work">
+<h2>Selected Work</h2>
+<div class="grid">
+<!-- Add project cards here -->
+</div>
+</section>
+
+
+<section id="contact" class="contact">
+<h2>Contact</h2>
+<p>Email: your.email@example.com</p>
+</section>
+</main>
+
+
+<footer class="site-footer">
+<p>© <span id="year"></span> M. Cengimbo. All rights reserved.</p>
+</footer>
+
+
+<script>
+// Small JS to set year and toggle nav — by M. Cengimbo
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelector('.nav-toggle')?.addEventListener('click', function () {
+document.querySelector('.nav-list')?.classList.toggle('open');
+});
+</script>
+</body>
+</html>

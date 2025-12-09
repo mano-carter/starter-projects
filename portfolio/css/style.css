@@ -1,0 +1,13 @@
+/* portfolio/css/style.css — by M. Cengimbo */
+:root{--accent:#0a84ff;--bg:#fff;--text:#111}
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;color:var(--text);background:var(--bg)}
+.site-header{padding:1rem;border-bottom:1px solid #eee}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.nav-list{list-style:none;margin:0;padding:0;display:flex;gap:1rem}
+.nav-list.open{display:block}
+.hero{padding:4rem 1rem;text-align:center}
+.cta{display:inline-block;margin-top:1rem;padding:0.6rem 1rem;border-radius:6px;background:var(--accent);color:#fff;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;padding:1rem}
+.site-footer{text-align:center;padding:2rem 1rem;border-top:1px solid #eee}
+@media (max-width:640px){.nav-list{display:none}}
